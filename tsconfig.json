@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "lib": [
+      "ES2020"
+    ],
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
+/* 
+EXPLANATION:
+=============
+This file configures how TypeScript compiles your code.
+
+KEY SETTINGS:
+- target: "ES2020" - Compile to modern JavaScript (ES2020)
+- module: "commonjs" - Use CommonJS modules (for Node.js)
+- outDir: "./dist" - Put compiled JavaScript in 'dist' folder
+- rootDir: "./src" - Source TypeScript files are in 'src' folder
+- strict: true - Enable all strict type checking options
+- esModuleInterop: true - Better compatibility with CommonJS modules
+- sourceMap: true - Generate source maps for debugging
+
+PROJECT STRUCTURE THIS CREATES:
+/your-project
+  /src          <- TypeScript source files (.ts)
+  /dist         <- Compiled JavaScript files (.js)
+  /node_modules <- Dependencies
+  tsconfig.json <- This file
+  package.json  <- Package configuration
+
+WHY TypeScript?
+- Catches errors at compile time, not runtime
+- Better IDE autocomplete and IntelliSense
+- Self-documenting code with types
+- Easier refactoring and maintenance
+*/
